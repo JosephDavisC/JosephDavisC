@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner_narrow.png" alt="Joseph Chamdani Banner" width="100%"/>
+  <img src="assets/banner_animated.svg" alt="Joseph Chamdani Banner" width="100%"/>
 </p>
 
 <table>
@@ -9,6 +9,8 @@
 ## Hey, I'm Joseph!
 
 **Informatics @ University of Washington**
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=2800&pause=1400&color=60A5FA&vCenter=true&width=460&height=30&lines=1st+place%2C+UW+Claude+Hackathon+2025;AI%2C+data+and+full+stack;Graduating+Spring+2027;Coffee+and+tennis+when+I'm+not+coding" alt="1st place UW Claude Hackathon 2025, AI, data and full stack, graduating Spring 2027, coffee and tennis when I'm not coding"/>
 
 I build things at the intersection of **AI, data, and full stack development**, mostly tools that solve real problems.
 
@@ -21,7 +23,7 @@ Originally from Jakarta, Indonesia. Now in Seattle, WA.
 
 </td>
 <td width="35%" align="center" valign="top">
-  <img src="assets/coffee_chibi.png" alt="Joe Chibi" width="240"/>
+  <img src="assets/coffee_chibi_animated.svg" alt="Joe Chibi" width="265"/>
   <br/>
   <a href="https://joechamdani.com">
     <img src="https://img.shields.io/badge/joechamdani.com-1a2540?style=for-the-badge&logo=googlechrome&logoColor=60A5FA" alt="Portfolio"/>
@@ -76,7 +78,7 @@ Originally from Jakarta, Indonesia. Now in Seattle, WA.
 ---
 
 <p align="center">
-  <img src="assets/headphone_joe.png" alt="Joe Vibing" width="100"/>
+  <img src="assets/headphone_joe_animated.svg" alt="Joe Vibing" width="113"/>
   <br/>
   <sub>Building cool stuff, one coffee at a time.</sub>
 </p>
