@@ -407,6 +407,18 @@ def button(theme, name, label, fill):
           f'<path class="nud" d="M{w-42} 29h20m-8-8l8 8-8 8" fill="none" stroke="{NAVY}" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>')
     s.save(f"btn-{name}-{theme}.svg")
 
+APPS = [("transfer", "Transfer tool"), ("dashboard", "Dashboard demo"), ("stream", "IShowStream"), ("jam", "Jam.AI Devpost")]
+
+def app(theme, name, label, i):
+    s = Svg(252, 70, label, theme)
+    s.style("@keyframes hop{0%,16%,100%{transform:none}4%{transform:translateY(-5px) rotate(-7deg)}8%{transform:translateY(0) rotate(5deg)}12%{transform:translateY(-2px)}}.hop{animation:hop 4.8s ease-in-out infinite}")
+    s.clip("k", 14, 11, 40, 40, 10)
+    s.add(s.box(2, 2, 242, 58, None, 12, 4, 6),
+          f'<g class="hop o" style="animation-delay:{i*.3:.1f}s"><image href="{art("app-"+name)}" x="14" y="11" width="40" height="40" clip-path="url(#k)"/>'
+          f'<rect x="14" y="11" width="40" height="40" rx="10" fill="none" stroke="{s.t["line"]}" stroke-width="2.5"/></g>',
+          s.text(66, 38, label, 20, "H", fit=168))
+    s.save(f"app-{name}-{theme}.svg")
+
 def bye(theme):
     s = Svg(460, 230, "Joe with a thumbs up: thanks for stopping by", theme)
     s.style("@keyframes wv{0%,40%,100%{transform:none}8%,24%{transform:rotate(-7deg)}16%,32%{transform:rotate(7deg)}}.wv{transform-box:fill-box;transform-origin:50% 100%;animation:wv 3.4s ease-in-out infinite}"
@@ -421,5 +433,6 @@ if __name__ == "__main__":
     for th in THEMES:
         header(th); day(th); cateroute(th); tools(th); bye(th)
         for c in CARDS: card(th, *c)
+        for i, a in enumerate(APPS): app(th, *a, i)
         button(th, "site", "joechamdani.com", YELLOW); button(th, "linkedin", "LinkedIn", BLUE); button(th, "email", "Email me", GREEN)
     print(f"{len(list(OUT.glob('*.svg')))} files, {sum(f.stat().st_size for f in OUT.glob('*.svg'))/1024:.0f} KB")

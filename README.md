@@ -19,7 +19,14 @@
 <a href="https://github.com/JosephDavisC/Jam.AI"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/jam-dark.svg"><img src="assets/readme/jam-light.svg" alt="Jam.AI. A diabetes helper for food questions and blood sugar tracking." width="380"></picture></a>
 </p>
 
-<p align="center"><b>Try them live:</b> <a href="https://transfer.joechamdani.cloud">Transfer tool</a> | <a href="https://dashboard-demo.joechamdani.com">Dashboard demo</a> | <a href="https://ishowstream-234sus25va-uc.a.run.app">IShowStream</a> | <a href="https://devpost.com/software/jam-ai">Jam.AI on Devpost</a></p>
+<p align="center"><b>Try them live</b></p>
+
+<p align="center">
+<a href="https://transfer.joechamdani.cloud"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/app-transfer-dark.svg"><img src="assets/readme/app-transfer-light.svg" alt="Try the Transfer tool" width="182"></picture></a>
+<a href="https://dashboard-demo.joechamdani.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/app-dashboard-dark.svg"><img src="assets/readme/app-dashboard-light.svg" alt="Try the Dashboard demo" width="182"></picture></a>
+<a href="https://ishowstream-234sus25va-uc.a.run.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/app-stream-dark.svg"><img src="assets/readme/app-stream-light.svg" alt="Try IShowStream" width="182"></picture></a>
+<a href="https://devpost.com/software/jam-ai"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/app-jam-dark.svg"><img src="assets/readme/app-jam-light.svg" alt="See Jam.AI on Devpost" width="182"></picture></a>
+</p>
 
 <h3>Tools I use</h3>
 
