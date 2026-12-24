@@ -335,8 +335,9 @@ def plaque(s, x, y):
 
 def cateroute(theme):
     INK, ROUTE, DOT, PAPER = "#1C1F1B", "#1F5A43", "#E2622B", "#F5EEDF"
-    s = Svg(1000, 290, "Cateroute. Keeps catering and banquet teams in sync, from the order to cleanup.", theme); t = s.t
-    s.add(s.box(4, 4, 980, 270, r=18), plaque(s, 36, 30),
+    s = Svg(1000, 290, "Cateroute, co-founder. Keeps catering and banquet teams in sync, from the order to cleanup.", theme); t = s.t
+    s.add(s.box(4, 4, 980, 270, r=18), plaque(s, 220, 30),
+          f'<rect x="37.5" y="31.5" width="172" height="41" rx="7" fill="{t["chip"]}" stroke="{t["line"]}" stroke-width="3"/>', s.text(123.5, 60, "Co-founder", 24, "H", anchor="middle", fit=146),
           s.text(36, 186, "Keeps catering and banquet teams in", 21, "P", t["soft"], fit=390), s.text(36, 212, "sync, from the order to cleanup.", 21, "P", t["soft"]),
           s.text(36, 250, "cateroute.com", 19, "J"))
     cateroute_logo(s, theme)

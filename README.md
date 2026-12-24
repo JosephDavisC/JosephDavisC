@@ -2,7 +2,7 @@
 
 <p>I'm an Informatics student at the <b>University of Washington</b>, graduating Spring 2027. I like building AI, data and full stack tools that fix something annoying in real life. I'm also a Technical Officer at <a href="https://swecc.org">SWECC</a>, where I work on the club website and mentor SWECC Labs.</p>
 
-<a href="https://cateroute.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/cateroute-dark.svg"><img src="assets/readme/cateroute-light.svg" alt="Cateroute. Keeps catering and banquet teams in sync, from the order to cleanup." width="100%"></picture></a>
+<a href="https://cateroute.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/cateroute-dark.svg"><img src="assets/readme/cateroute-light.svg" alt="Cateroute, co-founder. Keeps catering and banquet teams in sync, from the order to cleanup." width="100%"></picture></a>
 
 <h3>A day of building</h3>
 
